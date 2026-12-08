@@ -1,0 +1,2284 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal CV and Portfolio of Youssef Mohamed Nady - Third-Year Business Administration Student, Aspiring Data Analyst, and AI Enthusiast.">
+    <meta name="keywords" content="Youssef Mohamed Nady, Data Analyst, Business Intelligence, Applied AI, Portfolio, CV, Faculty of Commerce">
+    <meta name="author" content="Youssef Mohamed Nady">
+    <title>Youssef Mohamed Nady | Business & Data Analytics Portfolio</title>
+
+    <!-- Google Fonts: Poppins & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        /* ==========================================================================
+           1. CSS VARIABLES & THEME SETUP
+           ========================================================================== */
+        :root {
+            /* Color Palette: Dark Navy, Crisp White, Royal Blue Accents */
+            --navy-dark: #070d19;
+            --navy-primary: #0b132b;
+            --navy-secondary: #1c2541;
+            --navy-card: #131d36;
+            
+            --blue-accent: #2563eb;
+            --blue-bright: #3b82f6;
+            --blue-glow: rgba(59, 130, 246, 0.25);
+            --cyan-accent: #0ea5e9;
+
+            --white: #ffffff;
+            --bg-light: #f8fafc;
+            --bg-light-alt: #f1f5f9;
+            
+            --text-dark: #0f172a;
+            --text-muted-dark: #475569;
+            --text-light: #f8fafc;
+            --text-muted-light: #94a3b8;
+
+            --border-light: #e2e8f0;
+            --border-dark: rgba(255, 255, 255, 0.08);
+
+            /* Shadows & Radii */
+            --shadow-sm: 0 2px 8px rgba(11, 19, 43, 0.05);
+            --shadow-md: 0 10px 25px -5px rgba(11, 19, 43, 0.08), 0 8px 10px -6px rgba(11, 19, 43, 0.04);
+            --shadow-lg: 0 20px 35px -10px rgba(11, 19, 43, 0.15);
+            --shadow-glow: 0 0 25px var(--blue-glow);
+
+            --radius-sm: 8px;
+            --radius-md: 14px;
+            --radius-lg: 22px;
+            --radius-full: 9999px;
+
+            /* Transitions */
+            --transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+        }
+
+        /* ==========================================================================
+           2. RESET & BASE TYPOGRAPHY
+           ========================================================================== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            line-height: 1.65;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, h5, h6, .logo {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.25;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: var(--transition);
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        .section {
+            padding: 6rem 0;
+        }
+
+        .section-dark {
+            background-color: var(--navy-primary);
+            color: var(--text-light);
+        }
+
+        .section-alt {
+            background-color: var(--bg-light-alt);
+        }
+
+        /* Section Header Styling */
+        .section-header {
+            text-align: center;
+            max-width: 680px;
+            margin: 0 auto 4rem;
+        }
+
+        .section-subtitle {
+            display: inline-block;
+            font-family: 'Poppins', sans-serif;
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--blue-accent);
+            background: rgba(37, 99, 235, 0.1);
+            padding: 0.35rem 1rem;
+            border-radius: var(--radius-full);
+            margin-bottom: 0.85rem;
+        }
+
+        .section-dark .section-subtitle {
+            color: var(--cyan-accent);
+            background: rgba(14, 165, 233, 0.15);
+        }
+
+        .section-title {
+            font-size: 2.35rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+
+        .section-desc {
+            color: var(--text-muted-dark);
+            font-size: 1.02rem;
+        }
+
+        .section-dark .section-desc {
+            color: var(--text-muted-light);
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.6rem;
+            padding: 0.85rem 1.85rem;
+            font-family: 'Poppins', sans-serif;
+            font-size: 0.95rem;
+            font-weight: 600;
+            border-radius: var(--radius-sm);
+            cursor: pointer;
+            border: 2px solid transparent;
+            transition: var(--transition);
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--blue-accent), var(--cyan-accent));
+            color: var(--white);
+            box-shadow: 0 8px 20px rgba(37, 99, 235, 0.3);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 25px rgba(37, 99, 235, 0.45);
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: var(--white);
+            border-color: rgba(255, 255, 255, 0.3);
+        }
+
+        .btn-outline:hover {
+            background: var(--white);
+            color: var(--navy-primary);
+            border-color: var(--white);
+            transform: translateY(-3px);
+        }
+
+        /* ==========================================================================
+           3. NAVIGATION BAR
+           ========================================================================== */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            padding: 1.15rem 0;
+            transition: var(--transition);
+            background: rgba(7, 13, 25, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border-dark);
+        }
+
+        .navbar.scrolled {
+            padding: 0.85rem 0;
+            background: rgba(7, 13, 25, 0.96);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+        }
+
+        .nav-container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            font-size: 1.45rem;
+            font-weight: 700;
+            color: var(--white);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .logo span {
+            color: var(--blue-bright);
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+        }
+
+        .nav-link {
+            font-size: 0.92rem;
+            font-weight: 500;
+            color: var(--text-muted-light);
+            position: relative;
+            padding: 0.25rem 0;
+        }
+
+        .nav-link:hover,
+        .nav-link.active {
+            color: var(--white);
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--blue-bright);
+            transition: var(--transition);
+        }
+
+        .nav-link:hover::after,
+        .nav-link.active::after {
+            width: 100%;
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--white);
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        /* ==========================================================================
+           4. HERO SECTION
+           ========================================================================== */
+        .hero {
+            min-height: 100vh;
+            background: radial-gradient(circle at 80% 20%, rgba(37, 99, 235, 0.18) 0%, transparent 45%),
+                        radial-gradient(circle at 15% 80%, rgba(14, 165, 233, 0.12) 0%, transparent 40%),
+                        var(--navy-dark);
+            color: var(--white);
+            display: flex;
+            align-items: center;
+            padding-top: 6rem;
+            padding-bottom: 4rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Subtle Grid Background Pattern */
+        .hero::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background-image: linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+                              linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+            background-size: 40px 40px;
+            pointer-events: none;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 3.5rem;
+            align-items: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: rgba(59, 130, 246, 0.15);
+            border: 1px solid rgba(59, 130, 246, 0.35);
+            color: #93c5fd;
+            padding: 0.45rem 1rem;
+            border-radius: var(--radius-full);
+            font-size: 0.85rem;
+            font-weight: 500;
+            margin-bottom: 1.25rem;
+        }
+
+        .hero-badge .dot {
+            width: 8px;
+            height: 8px;
+            background: #38bdf8;
+            border-radius: 50%;
+            box-shadow: 0 0 8px #38bdf8;
+        }
+
+        .hero-title {
+            font-size: 3.4rem;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+            margin-bottom: 0.75rem;
+        }
+
+        .hero-title span {
+            background: linear-gradient(135deg, #60a5fa, #38bdf8);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero-tagline {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.25rem;
+            font-weight: 500;
+            color: #cbd5e1;
+            margin-bottom: 1.5rem;
+        }
+
+        .hero-tagline .separator {
+            color: var(--blue-bright);
+            margin: 0 0.4rem;
+        }
+
+        .hero-bio {
+            color: var(--text-muted-light);
+            font-size: 1.05rem;
+            max-width: 580px;
+            margin-bottom: 2.25rem;
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-bottom: 2.5rem;
+        }
+
+        .hero-socials {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .hero-socials span {
+            font-size: 0.85rem;
+            color: var(--text-muted-light);
+            margin-right: 0.25rem;
+        }
+
+        .social-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-size: 1rem;
+        }
+
+        .social-icon:hover {
+            background: var(--blue-accent);
+            border-color: var(--blue-accent);
+            transform: translateY(-3px);
+        }
+
+        /* Profile Photo Container */
+        .hero-image-wrapper {
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .profile-frame {
+            position: relative;
+            width: 340px;
+            height: 340px;
+            border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+            background: linear-gradient(135deg, var(--blue-accent), var(--cyan-accent));
+            padding: 6px;
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.5), var(--shadow-glow);
+            animation: morph 8s ease-in-out infinite;
+        }
+
+        @keyframes morph {
+            0%, 100% { border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%; }
+            50% { border-radius: 58% 42% 38% 62% / 52% 58% 42% 48%; }
+        }
+
+        .profile-inner {
+            width: 100%;
+            height: 100%;
+            border-radius: inherit;
+            overflow: hidden;
+            background: var(--navy-secondary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+
+        .profile-inner img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center top;
+        }
+
+        /* Fallback placeholder if p.jpeg isn't loaded yet */
+        .profile-fallback {
+            display: none;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 1.5rem;
+            color: var(--text-muted-light);
+        }
+
+        .profile-fallback i {
+            font-size: 4rem;
+            color: var(--blue-bright);
+            margin-bottom: 0.75rem;
+        }
+
+        /* Floating Data Badges around Profile */
+        .floating-card {
+            position: absolute;
+            background: rgba(19, 29, 54, 0.92);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(59, 130, 246, 0.3);
+            padding: 0.75rem 1.1rem;
+            border-radius: var(--radius-md);
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.35);
+            animation: float 4s ease-in-out infinite;
+        }
+
+        .floating-card.card-1 {
+            top: 15px;
+            left: -15px;
+        }
+
+        .floating-card.card-2 {
+            bottom: 20px;
+            right: -15px;
+            animation-delay: 2s;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-8px); }
+        }
+
+        .floating-icon {
+            width: 38px;
+            height: 38px;
+            border-radius: 10px;
+            background: rgba(37, 99, 235, 0.2);
+            color: #60a5fa;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.1rem;
+        }
+
+        .floating-text strong {
+            display: block;
+            font-size: 0.85rem;
+            color: var(--white);
+        }
+
+        .floating-text span {
+            font-size: 0.75rem;
+            color: var(--text-muted-light);
+        }
+
+        /* ==========================================================================
+           5. ABOUT ME SECTION
+           ========================================================================== */
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 3.5rem;
+            align-items: center;
+        }
+
+        .about-content h3 {
+            font-size: 1.75rem;
+            color: var(--navy-primary);
+            margin-bottom: 1.25rem;
+        }
+
+        .about-content p {
+            color: var(--text-muted-dark);
+            margin-bottom: 1.15rem;
+            font-size: 1.02rem;
+        }
+
+        .interest-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.65rem;
+            margin-top: 1.5rem;
+        }
+
+        .interest-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.45rem;
+            background: var(--white);
+            border: 1px solid var(--border-light);
+            padding: 0.5rem 1rem;
+            border-radius: var(--radius-full);
+            font-size: 0.88rem;
+            font-weight: 500;
+            color: var(--navy-primary);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .interest-tag i {
+            color: var(--blue-accent);
+        }
+
+        .about-cards {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.25rem;
+        }
+
+        .stat-card {
+            background: var(--white);
+            padding: 1.75rem;
+            border-radius: var(--radius-md);
+            border: 1px solid var(--border-light);
+            box-shadow: var(--shadow-md);
+            transition: var(--transition);
+        }
+
+        .stat-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--blue-bright);
+        }
+
+        .stat-icon {
+            width: 48px;
+            height: 48px;
+            border-radius: 12px;
+            background: rgba(37, 99, 235, 0.1);
+            color: var(--blue-accent);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.35rem;
+            margin-bottom: 1rem;
+        }
+
+        .stat-card h4 {
+            font-size: 1.1rem;
+            color: var(--navy-primary);
+            margin-bottom: 0.35rem;
+        }
+
+        .stat-card p {
+            font-size: 0.88rem;
+            color: var(--text-muted-dark);
+        }
+
+        /* ==========================================================================
+           6. EDUCATION & CERTIFICATIONS SECTION
+           ========================================================================== */
+        .edu-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.75rem;
+        }
+
+        .edu-card {
+            background: var(--white);
+            border-radius: var(--radius-md);
+            padding: 2rem;
+            border: 1px solid var(--border-light);
+            box-shadow: var(--shadow-md);
+            position: relative;
+            overflow: hidden;
+            transition: var(--transition);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .edu-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(90deg, var(--blue-accent), var(--cyan-accent));
+        }
+
+        .edu-card:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .edu-type {
+            display: inline-block;
+            font-size: 0.78rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--blue-accent);
+            background: rgba(37, 99, 235, 0.08);
+            padding: 0.3rem 0.8rem;
+            border-radius: var(--radius-full);
+            margin-bottom: 1.25rem;
+            align-self: flex-start;
+        }
+
+        .edu-icon {
+            width: 54px;
+            height: 54px;
+            border-radius: 14px;
+            background: var(--navy-primary);
+            color: var(--white);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.4rem;
+            margin-bottom: 1.25rem;
+        }
+
+        .edu-card h3 {
+            font-size: 1.25rem;
+            color: var(--navy-primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .edu-institution {
+            font-weight: 600;
+            color: var(--blue-accent);
+            font-size: 0.95rem;
+            margin-bottom: 0.85rem;
+            display: flex;
+            align-items: center;
+            gap: 0.45rem;
+        }
+
+        .edu-card p {
+            color: var(--text-muted-dark);
+            font-size: 0.92rem;
+            margin-top: auto;
+        }
+
+        /* ==========================================================================
+           7. SKILLS SECTION
+           ========================================================================== */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2.5rem;
+        }
+
+        .skill-category-card {
+            background: var(--white);
+            padding: 2.25rem;
+            border-radius: var(--radius-lg);
+            border: 1px solid var(--border-light);
+            box-shadow: var(--shadow-md);
+        }
+
+        .category-header {
+            display: flex;
+            align-items: center;
+            gap: 0.85rem;
+            margin-bottom: 1.75rem;
+            padding-bottom: 1rem;
+            border-bottom: 1px solid var(--border-light);
+        }
+
+        .category-icon {
+            width: 44px;
+            height: 44px;
+            border-radius: 10px;
+            background: linear-gradient(135deg, var(--navy-primary), var(--navy-secondary));
+            color: var(--white);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.15rem;
+        }
+
+        .category-header h3 {
+            font-size: 1.3rem;
+            color: var(--navy-primary);
+        }
+
+        .skill-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1.25rem;
+        }
+
+        .skill-item-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 0.45rem;
+        }
+
+        .skill-name {
+            font-weight: 600;
+            font-size: 0.95rem;
+            color: var(--text-dark);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .learning-badge {
+            font-size: 0.72rem;
+            font-weight: 600;
+            background: rgba(14, 165, 233, 0.14);
+            color: #0284c7;
+            padding: 0.15rem 0.55rem;
+            border-radius: var(--radius-full);
+        }
+
+        .skill-percent {
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--blue-accent);
+        }
+
+        .progress-track {
+            width: 100%;
+            height: 8px;
+            background: var(--bg-light-alt);
+            border-radius: var(--radius-full);
+            overflow: hidden;
+        }
+
+        .progress-fill {
+            height: 100%;
+            width: 0;
+            background: linear-gradient(90deg, var(--blue-accent), var(--cyan-accent));
+            border-radius: var(--radius-full);
+            transition: width 1.2s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        /* ==========================================================================
+           8. COURSES & FUTURE LEARNING ROADMAP
+           ========================================================================== */
+        .roadmap-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(265px, 1fr));
+            gap: 1.35rem;
+        }
+
+        .roadmap-card {
+            background: var(--navy-card);
+            border: 1px solid var(--border-dark);
+            border-radius: var(--radius-md);
+            padding: 1.5rem;
+            transition: var(--transition);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .roadmap-card:hover {
+            transform: translateY(-5px);
+            border-color: rgba(59, 130, 246, 0.5);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        .roadmap-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 0.75rem;
+            margin-bottom: 1rem;
+        }
+
+        .roadmap-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 10px;
+            background: rgba(59, 130, 246, 0.15);
+            color: #60a5fa;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.1rem;
+            flex-shrink: 0;
+        }
+
+        .roadmap-badge {
+            font-size: 0.72rem;
+            font-weight: 600;
+            color: #38bdf8;
+            background: rgba(56, 189, 248, 0.12);
+            border: 1px solid rgba(56, 189, 248, 0.25);
+            padding: 0.25rem 0.65rem;
+            border-radius: var(--radius-full);
+            white-space: nowrap;
+        }
+
+        .roadmap-card h3 {
+            font-size: 1.05rem;
+            color: var(--white);
+            margin-bottom: 0.5rem;
+        }
+
+        .roadmap-card p {
+            font-size: 0.85rem;
+            color: var(--text-muted-light);
+        }
+
+        /* ==========================================================================
+           9. PROJECTS PORTFOLIO SECTION
+           ========================================================================== */
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 2rem;
+        }
+
+        .project-card {
+            background: var(--white);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            border: 1px solid var(--border-light);
+            box-shadow: var(--shadow-md);
+            transition: var(--transition);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .project-card:hover {
+            transform: translateY(-7px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        /* Stylized Visual Project Placeholder */
+        .project-preview {
+            height: 210px;
+            background: linear-gradient(135deg, var(--navy-primary), var(--navy-secondary));
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 1.5rem;
+            color: var(--white);
+            overflow: hidden;
+        }
+
+        .project-preview::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background-image: radial-gradient(rgba(255, 255, 255, 0.1) 1px, transparent 1px);
+            background-size: 18px 18px;
+        }
+
+        .project-preview i.main-preview-icon {
+            font-size: 3.2rem;
+            color: #60a5fa;
+            margin-bottom: 0.6rem;
+            position: relative;
+            z-index: 1;
+            transition: var(--transition);
+        }
+
+        .project-card:hover .project-preview i.main-preview-icon {
+            transform: scale(1.1);
+            color: #38bdf8;
+        }
+
+        .preview-caption {
+            font-size: 0.8rem;
+            color: #cbd5e1;
+            position: relative;
+            z-index: 1;
+            background: rgba(7, 13, 25, 0.6);
+            padding: 0.25rem 0.75rem;
+            border-radius: var(--radius-full);
+        }
+
+        .placeholder-ribbon {
+            position: absolute;
+            top: 14px;
+            right: 14px;
+            background: rgba(245, 158, 11, 0.18);
+            border: 1px solid rgba(245, 158, 11, 0.5);
+            color: #fcd34d;
+            font-size: 0.74rem;
+            font-weight: 600;
+            padding: 0.28rem 0.75rem;
+            border-radius: var(--radius-full);
+            z-index: 2;
+            display: flex;
+            align-items: center;
+            gap: 0.35rem;
+        }
+
+        .project-body {
+            padding: 1.75rem;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+        }
+
+        .project-body h3 {
+            font-size: 1.3rem;
+            color: var(--navy-primary);
+            margin-bottom: 0.65rem;
+        }
+
+        .project-body p {
+            color: var(--text-muted-dark);
+            font-size: 0.94rem;
+            margin-bottom: 1.35rem;
+            flex-grow: 1;
+        }
+
+        .project-tech {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-bottom: 1.25rem;
+        }
+
+        .tech-pill {
+            font-size: 0.78rem;
+            font-weight: 600;
+            background: var(--bg-light-alt);
+            color: var(--navy-primary);
+            padding: 0.3rem 0.75rem;
+            border-radius: var(--radius-sm);
+            border: 1px solid var(--border-light);
+        }
+
+        .project-footer {
+            padding-top: 1rem;
+            border-top: 1px solid var(--border-light);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.85rem;
+            color: var(--text-muted-dark);
+        }
+
+        .project-status {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            font-weight: 500;
+            color: var(--blue-accent);
+        }
+
+        /* ==========================================================================
+           10. CONTACT SECTION
+           ========================================================================== */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 0.9fr 1.1fr;
+            gap: 3rem;
+            align-items: start;
+        }
+
+        .contact-info-box {
+            background: var(--navy-card);
+            border: 1px solid var(--border-dark);
+            border-radius: var(--radius-lg);
+            padding: 2.25rem;
+        }
+
+        .contact-info-box h3 {
+            font-size: 1.5rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .contact-info-box > p {
+            color: var(--text-muted-light);
+            font-size: 0.95rem;
+            margin-bottom: 2rem;
+        }
+
+        .contact-items {
+            display: flex;
+            flex-direction: column;
+            gap: 1.35rem;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .contact-icon {
+            width: 46px;
+            height: 46px;
+            border-radius: 12px;
+            background: rgba(59, 130, 246, 0.15);
+            color: #60a5fa;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.15rem;
+            flex-shrink: 0;
+        }
+
+        .contact-details span {
+            display: block;
+            font-size: 0.8rem;
+            color: var(--text-muted-light);
+        }
+
+        .contact-details a,
+        .contact-details strong {
+            font-size: 0.98rem;
+            font-weight: 500;
+            color: var(--white);
+        }
+
+        .contact-details a:hover {
+            color: #60a5fa;
+        }
+
+        /* Contact Form */
+        .contact-form-card {
+            background: var(--white);
+            color: var(--text-dark);
+            padding: 2.5rem;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.25rem;
+        }
+
+        .form-group {
+            margin-bottom: 1.25rem;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 0.88rem;
+            font-weight: 600;
+            color: var(--navy-primary);
+            margin-bottom: 0.45rem;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 0.85rem 1rem;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.95rem;
+            color: var(--text-dark);
+            background: var(--bg-light);
+            border: 1px solid var(--border-light);
+            border-radius: var(--radius-sm);
+            transition: var(--transition);
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--blue-accent);
+            background: var(--white);
+            box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.12);
+        }
+
+        textarea.form-control {
+            min-height: 130px;
+            resize: vertical;
+        }
+
+        .form-feedback {
+            display: none;
+            margin-top: 1rem;
+            padding: 0.85rem 1rem;
+            border-radius: var(--radius-sm);
+            background: rgba(16, 185, 129, 0.12);
+            border: 1px solid #10b981;
+            color: #065f46;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+
+        /* ==========================================================================
+           11. FOOTER & BACK TO TOP
+           ========================================================================== */
+        .footer {
+            background: var(--navy-dark);
+            color: var(--text-muted-light);
+            padding: 3.5rem 0 2rem;
+            border-top: 1px solid var(--border-dark);
+        }
+
+        .footer-top {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1.5rem;
+            padding-bottom: 2rem;
+            border-bottom: 1px solid var(--border-dark);
+        }
+
+        .footer-brand p {
+            font-size: 0.9rem;
+            margin-top: 0.4rem;
+            max-width: 380px;
+        }
+
+        .footer-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            font-size: 0.9rem;
+        }
+
+        .footer-links a:hover {
+            color: var(--white);
+        }
+
+        .footer-socials {
+            display: flex;
+            gap: 0.75rem;
+        }
+
+        .footer-bottom {
+            padding-top: 1.5rem;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+            font-size: 0.85rem;
+        }
+
+        /* Back to Top Button */
+        .back-to-top {
+            position: fixed;
+            bottom: 28px;
+            right: 28px;
+            width: 46px;
+            height: 46px;
+            border-radius: 50%;
+            background: var(--blue-accent);
+            color: var(--white);
+            border: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.1rem;
+            cursor: pointer;
+            box-shadow: 0 8px 20px rgba(37, 99, 235, 0.4);
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(15px);
+            transition: var(--transition);
+            z-index: 999;
+        }
+
+        .back-to-top.visible {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+
+        .back-to-top:hover {
+            background: var(--cyan-accent);
+            transform: translateY(-4px);
+        }
+
+        /* ==========================================================================
+           12. SCROLL REVEAL ANIMATIONS
+           ========================================================================== */
+        .reveal {
+            opacity: 0;
+            transform: translateY(28px);
+            transition: opacity 0.7s ease, transform 0.7s ease;
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* ==========================================================================
+           13. RESPONSIVE DESIGN (TABLET & MOBILE)
+           ========================================================================== */
+        @media (max-width: 992px) {
+            .hero-grid,
+            .about-grid,
+            .contact-grid {
+                grid-template-columns: 1fr;
+                gap: 2.5rem;
+            }
+
+            .hero-image-wrapper {
+                order: -1;
+            }
+
+            .hero-content {
+                text-align: center;
+            }
+
+            .hero-bio {
+                margin-left: auto;
+                margin-right: auto;
+            }
+
+            .hero-actions,
+            .hero-socials {
+                justify-content: center;
+            }
+
+            .edu-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .skills-grid,
+            .projects-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .mobile-menu-btn {
+                display: block;
+            }
+
+            .nav-links {
+                position: fixed;
+                top: 68px;
+                left: 0;
+                width: 100%;
+                background: var(--navy-dark);
+                flex-direction: column;
+                padding: 2rem 1.5rem;
+                gap: 1.25rem;
+                border-bottom: 1px solid var(--border-dark);
+                transform: translateY(-150%);
+                opacity: 0;
+                transition: var(--transition);
+                pointer-events: none;
+            }
+
+            .nav-links.open {
+                transform: translateY(0);
+                opacity: 1;
+                pointer-events: auto;
+            }
+
+            .hero-title {
+                font-size: 2.45rem;
+            }
+
+            .hero-tagline {
+                font-size: 1.05rem;
+            }
+
+            .profile-frame {
+                width: 270px;
+                height: 270px;
+            }
+
+            .floating-card {
+                padding: 0.55rem 0.85rem;
+            }
+
+            .floating-card.card-1 {
+                left: 0;
+            }
+
+            .floating-card.card-2 {
+                right: 0;
+            }
+
+            .section {
+                padding: 4.5rem 0;
+            }
+
+            .section-title {
+                font-size: 1.95rem;
+            }
+
+            .about-cards,
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ======================================================================
+         NAVIGATION BAR
+         ====================================================================== -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo">
+                <i class="fa-solid fa-chart-line" style="color: var(--blue-bright);"></i>
+                Youssef<span>.Nady</span>
+            </a>
+
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle navigation menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <nav>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#education" class="nav-link">Education</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#roadmap" class="nav-link">Roadmap</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ======================================================================
+         HERO / HOME SECTION
+         ====================================================================== -->
+    <section class="hero" id="home">
+        <div class="container hero-grid">
+            <!-- Left Content -->
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="dot"></span>
+                    Open to Internships & Entry-Level Data Roles
+                </div>
+
+                <h1 class="hero-title">Youssef Mohamed <span>Nady</span></h1>
+
+                <p class="hero-tagline">
+                    Business Student <span class="separator">|</span> Aspiring Data Analyst <span class="separator">|</span> AI Enthusiast
+                </p>
+
+                <p class="hero-bio">
+                    Ambitious Third-Year Faculty of Commerce student bridging strategic business acumen with Applied Artificial Intelligence and Data Analysis to turn raw datasets into actionable business intelligence.
+                </p>
+
+                <div class="hero-actions">
+                    <button id="downloadCvBtn" class="btn btn-primary">
+                        <i class="fa-solid fa-file-arrow-down"></i>
+                        Download CV
+                    </button>
+                    <a href="#contact" class="btn btn-outline">
+                        <i class="fa-regular fa-paper-plane"></i>
+                        Contact Me
+                    </a>
+                </div>
+
+                <div class="hero-socials">
+                    <span>Connect:</span>
+                    <a href="#contact" class="social-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#contact" class="social-icon" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="#contact" class="social-icon" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                </div>
+            </div>
+
+            <!-- Right Profile Photo -->
+            <div class="hero-image-wrapper">
+                <div class="profile-frame">
+                    <div class="profile-inner">
+                        <!-- Loads local profile image p.jpeg placed next to this HTML file -->
+                        <img src="p.jpeg" alt="Youssef Mohamed Nady - Portrait" onerror="this.style.display='none'; document.getElementById('photoFallback').style.display='flex';">
+                        <div class="profile-fallback" id="photoFallback">
+                            <i class="fa-solid fa-user-tie"></i>
+                            <strong>Youssef Mohamed Nady</strong>
+                            <small>Place <code>p.jpeg</code> in the same folder</small>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Floating Achievement Badges -->
+                <div class="floating-card card-1">
+                    <div class="floating-icon">
+                        <i class="fa-solid fa-database"></i>
+                    </div>
+                    <div class="floating-text">
+                        <strong>Data Analysis</strong>
+                        <span>Certified Diploma</span>
+                    </div>
+                </div>
+
+                <div class="floating-card card-2">
+                    <div class="floating-icon">
+                        <i class="fa-solid fa-brain"></i>
+                    </div>
+                    <div class="floating-text">
+                        <strong>Applied AI</strong>
+                        <span>Certified Diploma</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================================================================
+         ABOUT ME SECTION
+         ====================================================================== -->
+    <section class="section" id="about">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">Who I Am</span>
+                <h2 class="section-title">About Me</h2>
+                <p class="section-desc">Combining commercial strategy with modern data analytics and artificial intelligence.</p>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-content reveal">
+                    <h3>Transforming Business Decisions Through Data & AI</h3>
+                    <p>
+                        I am <strong>Youssef Mohamed Nady</strong>, an ambitious third-year student at the <strong>Faculty of Commerce</strong> with a strong passion for modern technology, data-driven decision-making, and artificial intelligence.
+                    </p>
+                    <p>
+                        While my academic background equips me with core foundations in accounting, finance, management, and economics, I have proactively expanded my capabilities through specialized diplomas in <strong>Data Analysis</strong> and <strong>Applied Artificial Intelligence</strong> at the Scientific Center.
+                    </p>
+                    <p>
+                        My goal is to bridge the gap between technical data teams and business stakeholders—translating complex datasets into clear visual insights, streamlined workflows, and measurable commercial growth.
+                    </p>
+
+                    <div class="interest-tags">
+                        <span class="interest-tag"><i class="fa-solid fa-chart-pie"></i> Data Analysis</span>
+                        <span class="interest-tag"><i class="fa-solid fa-robot"></i> Artificial Intelligence</span>
+                        <span class="interest-tag"><i class="fa-solid fa-magnifying-glass-chart"></i> Business Intelligence</span>
+                        <span class="interest-tag"><i class="fa-solid fa-microchip"></i> Technology</span>
+                    </div>
+                </div>
+
+                <div class="about-cards reveal">
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                        <h4>Commerce Student</h4>
+                        <p>3rd-Year undergraduate building strong business, financial, and operational foundations.</p>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fa-solid fa-chart-column"></i></div>
+                        <h4>Data Driven</h4>
+                        <p>Skilled in Excel, data cleaning, and structured visual storytelling for business insights.</p>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                        <h4>AI Practitioner</h4>
+                        <p>Leveraging generative AI tools and prompt engineering to optimize business productivity.</p>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fa-solid fa-bullseye"></i></div>
+                        <h4>Career Ready</h4>
+                        <p>Eager to contribute analytical value in internships and entry-level BI/Data Analyst roles.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================================================================
+         EDUCATION & CERTIFICATIONS SECTION
+         ====================================================================== -->
+    <section class="section section-alt" id="education">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">Academic & Credentials</span>
+                <h2 class="section-title">Education & Certifications</h2>
+                <p class="section-desc">My academic foundation in commerce paired with specialized technical diplomas.</p>
+            </div>
+
+            <div class="edu-grid">
+                <!-- Card 1 -->
+                <div class="edu-card reveal">
+                    <span class="edu-type">Undergraduate Degree</span>
+                    <div class="edu-icon"><i class="fa-solid fa-building-columns"></i></div>
+                    <h3>Bachelor of Commerce</h3>
+                    <div class="edu-institution">
+                        <i class="fa-solid fa-location-dot"></i>
+                        Faculty of Commerce – Third-Year Student
+                    </div>
+                    <p>
+                        Developing core competencies in Business Administration, Financial Accounting, Corporate Finance, Economics, and Organizational Management.
+                    </p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="edu-card reveal">
+                    <span class="edu-type">Professional Diploma</span>
+                    <div class="edu-icon"><i class="fa-solid fa-robot"></i></div>
+                    <h3>Applied AI Diploma</h3>
+                    <div class="edu-institution">
+                        <i class="fa-solid fa-certificate"></i>
+                        Scientific Center
+                    </div>
+                    <p>
+                        Completed practical training in Artificial Intelligence concepts, real-world business applications, AI automation workflows, and effective prompt engineering.
+                    </p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="edu-card reveal">
+                    <span class="edu-type">Professional Diploma</span>
+                    <div class="edu-icon"><i class="fa-solid fa-chart-line"></i></div>
+                    <h3>Data Analysis Diploma</h3>
+                    <div class="edu-institution">
+                        <i class="fa-solid fa-certificate"></i>
+                        Scientific Center
+                    </div>
+                    <p>
+                        Gained hands-on experience in the end-to-end data lifecycle: data collection, data cleaning, exploratory analysis, KPI tracking, and visualization.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================================================================
+         SKILLS SECTION
+         ====================================================================== -->
+    <section class="section" id="skills">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">Capabilities</span>
+                <h2 class="section-title">Technical & Business Skills</h2>
+                <p class="section-desc">A balanced blend of analytical tools, AI fluency, and commercial problem-solving abilities.</p>
+            </div>
+
+            <div class="skills-grid">
+                <!-- Technical Skills -->
+                <div class="skill-category-card reveal">
+                    <div class="category-header">
+                        <div class="category-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                        <h3>Technical Skills</h3>
+                    </div>
+
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <div class="skill-item-top">
+                                <span class="skill-name">Microsoft Excel</span>
+                                <span class="skill-percent">88%</span>
+                            </div>
+                            <div class="progress-track"><div class="progress-fill" data-width="88%"></div></div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-item-top">
+                                <span class="skill-name">Data Cleaning</span>
+                                <span class="skill-percent">85%</span>
+                            </div>
+                            <div class="progress-track"><div class="progress-fill" data-width="85%"></div></div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-item-top">
+                                <span class="skill-name">Data Visualization</span>
+                                <span class="skill-percent">82%</span>
+                            </div>
+                            <div class="progress-track"><div class="progress-fill" data-width="82%"></div></div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-item-top">
+                                <span class="skill-name">Artificial Intelligence Tools</span>
+                                <span class="skill-percent">90%</span>
+                            </div>
+                            <div class="progress-track"><div class="progress-fill" data-width="90%"></div></div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-item-top">
+                                <span class="skill-name">Prompt Engineering</span>
+                                <span class="skill-percent">88%</span>
+                            </div>
+                            <div class="progress-track"><div class="progress-fill" data-width="88%"></div></div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-item-top">
+                                <span class="skill-name">HTML & CSS Basics</span>
+                                <span class="skill-percent">75%</span>
+                            </div>
+                            <div class="progress-track"><div class="progress-fill" data-width="75%"></div></div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-item-top">
+                                <span class="skill-name">Power BI <span class="learning-badge">Learning</span></span>
+                                <span class="skill-percent">55%</span>
+                            </div>
+                            <div class="progress-track"><div class="progress-fill" data-width="55%"></div></div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-item-top">
+                                <span class="skill-name">SQL <span class="learning-badge">Learning</span></span>
+                                <span class="skill-percent">50%</span>
+                            </div>
+                            <div class="progress-track"><div class="progress-fill" data-width="50%"></div></div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-item-top">
+                                <span class="skill-name">Python for Data Analysis <span class="learning-badge">Learning</span></span>
+                                <span class="skill-percent">45%</span>
+                            </div>
+                            <div class="progress-track"><div class="progress-fill" data-width="45%"></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Business Skills -->
+                <div class="skill-category-card reveal">
+                    <div class="category-header">
+                        <div class="category-icon"><i class="fa-solid fa-briefcase"></i></div>
+                        <h3>Business Skills</h3>
+                    </div>
+
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <div class="skill-item-top">
+                                <span class="skill-name">Business Analysis</span>
+                                <span class="skill-percent">86%</span>
+                            </div>
+                            <div class="progress-track"><div class="progress-fill" data-width="86%"></div></div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-item-top">
+                                <span class="skill-name">Problem Solving</span>
+                                <span class="skill-percent">90%</span>
+                            </div>
+                            <div class="progress-track"><div class="progress-fill" data-width="90%"></div></div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-item-top">
+                                <span class="skill-name">Critical Thinking</span>
+                                <span class="skill-percent">88%</span>
+                            </div>
+                            <div class="progress-track"><div class="progress-fill" data-width="88%"></div></div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-item-top">
+                                <span class="skill-name">Financial Analysis Fundamentals</span>
+                                <span class="skill-percent">84%</span>
+                            </div>
+                            <div class="progress-track"><div class="progress-fill" data-width="84%"></div></div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-item-top">
+                                <span class="skill-name">Communication Skills</span>
+                                <span class="skill-percent">90%</span>
+                            </div>
+                            <div class="progress-track"><div class="progress-fill" data-width="90%"></div></div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-item-top">
+                                <span class="skill-name">Time Management</span>
+                                <span class="skill-percent">87%</span>
+                            </div>
+                            <div class="progress-track"><div class="progress-fill" data-width="87%"></div></div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-item-top">
+                                <span class="skill-name">Teamwork & Collaboration</span>
+                                <span class="skill-percent">92%</span>
+                            </div>
+                            <div class="progress-track"><div class="progress-fill" data-width="92%"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================================================================
+         COURSES & FUTURE LEARNING ROADMAP
+         ====================================================================== -->
+    <section class="section section-dark" id="roadmap">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">Continuous Growth</span>
+                <h2 class="section-title">Courses & Future Learning Roadmap</h2>
+                <p class="section-desc">Curated certifications and specialized tracks mapped out to deepen my technical expertise in Data Analytics, Business Intelligence, and Machine Learning.</p>
+            </div>
+
+            <div class="roadmap-grid">
+                <div class="roadmap-card reveal">
+                    <div class="roadmap-top">
+                        <div class="roadmap-icon"><i class="fa-solid fa-table"></i></div>
+                        <span class="roadmap-badge">Recommended Learning</span>
+                    </div>
+                    <h3>Advanced Excel for Data Analysis</h3>
+                    <p>Power Query, Power Pivot, dynamic arrays, complex lookups, and automated reporting.</p>
+                </div>
+
+                <div class="roadmap-card reveal">
+                    <div class="roadmap-top">
+                        <div class="roadmap-icon"><i class="fa-solid fa-chart-simple"></i></div>
+                        <span class="roadmap-badge">Recommended Learning</span>
+                    </div>
+                    <h3>Power BI for Business Intelligence</h3>
+                    <p>Data modeling, DAX formulas, and interactive executive dashboard storytelling.</p>
+                </div>
+
+                <div class="roadmap-card reveal">
+                    <div class="roadmap-top">
+                        <div class="roadmap-icon"><i class="fa-solid fa-database"></i></div>
+                        <span class="roadmap-badge">Recommended Learning</span>
+                    </div>
+                    <h3>SQL Fundamentals</h3>
+                    <p>Relational database querying, joins, aggregations, CTEs, and data extraction.</p>
+                </div>
+
+                <div class="roadmap-card reveal">
+                    <div class="roadmap-top">
+                        <div class="roadmap-icon"><i class="fa-brands fa-python"></i></div>
+                        <span class="roadmap-badge">Recommended Learning</span>
+                    </div>
+                    <h3>Python for Data Analysis</h3>
+                    <p>Data manipulation and exploratory analysis using Pandas, NumPy, and Matplotlib.</p>
+                </div>
+
+                <div class="roadmap-card reveal">
+                    <div class="roadmap-top">
+                        <div class="roadmap-icon"><i class="fa-solid fa-square-root-variable"></i></div>
+                        <span class="roadmap-badge">Recommended Learning</span>
+                    </div>
+                    <h3>Statistics for Data Science</h3>
+                    <p>Probability distributions, hypothesis testing, A/B testing, and regression analysis.</p>
+                </div>
+
+                <div class="roadmap-card reveal">
+                    <div class="roadmap-top">
+                        <div class="roadmap-icon"><i class="fa-solid fa-network-wired"></i></div>
+                        <span class="roadmap-badge">Recommended Learning</span>
+                    </div>
+                    <h3>Machine Learning Fundamentals</h3>
+                    <p>Supervised and unsupervised predictive modeling for business forecasting.</p>
+                </div>
+
+                <div class="roadmap-card reveal">
+                    <div class="roadmap-top">
+                        <div class="roadmap-icon"><i class="fa-brands fa-google"></i></div>
+                        <span class="roadmap-badge">Recommended Learning</span>
+                    </div>
+                    <h3>Google Data Analytics Professional Certificate</h3>
+                    <p>End-to-end industry-recognized program covering R, SQL, Tableau, and spreadsheets.</p>
+                </div>
+
+                <div class="roadmap-card reveal">
+                    <div class="roadmap-top">
+                        <div class="roadmap-icon"><i class="fa-brands fa-microsoft"></i></div>
+                        <span class="roadmap-badge">Recommended Learning</span>
+                    </div>
+                    <h3>Microsoft Power BI Data Analyst (PL-300)</h3>
+                    <p>Official Microsoft certification validating enterprise BI data preparation and modeling.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================================================================
+         PROJECTS PORTFOLIO SECTION
+         ====================================================================== -->
+    <section class="section section-alt" id="projects">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">Portfolio Showcase</span>
+                <h2 class="section-title">Featured Projects</h2>
+                <p class="section-desc">Sample portfolio concepts demonstrating my analytical workflow. Actual project case studies and live dashboards will replace these placeholders soon.</p>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <article class="project-card reveal">
+                    <div class="project-preview">
+                        <span class="placeholder-ribbon"><i class="fa-solid fa-flask"></i> Sample Project Placeholder</span>
+                        <i class="fa-solid fa-chart-area main-preview-icon"></i>
+                        <span class="preview-caption">Dashboard Preview Image Placeholder</span>
+                    </div>
+                    <div class="project-body">
+                        <h3>Sales Data Analysis Dashboard</h3>
+                        <p>
+                            An interactive retail sales dashboard designed to track regional revenue trends, top-performing product categories, seasonal fluctuations, and customer purchasing behavior to support inventory and marketing decisions.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-pill">Microsoft Excel</span>
+                            <span class="tech-pill">Power BI</span>
+                            <span class="tech-pill">Data Cleaning</span>
+                            <span class="tech-pill">KPI Design</span>
+                        </div>
+                        <div class="project-footer">
+                            <span class="project-status"><i class="fa-regular fa-clock"></i> Placeholder – Actual Work Coming Soon</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 2 -->
+                <article class="project-card reveal">
+                    <div class="project-preview">
+                        <span class="placeholder-ribbon"><i class="fa-solid fa-flask"></i> Sample Project Placeholder</span>
+                        <i class="fa-solid fa-magnifying-glass-chart main-preview-icon"></i>
+                        <span class="preview-caption">Analytics Report Image Placeholder</span>
+                    </div>
+                    <div class="project-body">
+                        <h3>Business Performance Analysis</h3>
+                        <p>
+                            A comprehensive operational review analyzing quarterly departmental KPIs, cost-to-revenue ratios, and profit margins to identify efficiency bottlenecks and recommend data-backed growth strategies.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-pill">Business Analysis</span>
+                            <span class="tech-pill">Excel</span>
+                            <span class="tech-pill">SQL</span>
+                            <span class="tech-pill">Data Visualization</span>
+                        </div>
+                        <div class="project-footer">
+                            <span class="project-status"><i class="fa-regular fa-clock"></i> Placeholder – Actual Work Coming Soon</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 3 -->
+                <article class="project-card reveal">
+                    <div class="project-preview">
+                        <span class="placeholder-ribbon"><i class="fa-solid fa-flask"></i> Sample Project Placeholder</span>
+                        <i class="fa-solid fa-file-invoice-dollar main-preview-icon"></i>
+                        <span class="preview-caption">Financial Model Image Placeholder</span>
+                    </div>
+                    <div class="project-body">
+                        <h3>Excel Financial Dashboard</h3>
+                        <p>
+                            A dynamic corporate financial reporting template featuring automated variance analysis (Budget vs. Actual), cash flow tracking, expense breakdowns, and executive summary charts using Pivot Tables.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-pill">Advanced Excel</span>
+                            <span class="tech-pill">Financial Analysis</span>
+                            <span class="tech-pill">Pivot Tables</span>
+                        </div>
+                        <div class="project-footer">
+                            <span class="project-status"><i class="fa-regular fa-clock"></i> Placeholder – Actual Work Coming Soon</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 4 -->
+                <article class="project-card reveal">
+                    <div class="project-preview">
+                        <span class="placeholder-ribbon"><i class="fa-solid fa-flask"></i> Sample Project Placeholder</span>
+                        <i class="fa-solid fa-robot main-preview-icon"></i>
+                        <span class="preview-caption">AI Workflow Image Placeholder</span>
+                    </div>
+                    <div class="project-body">
+                        <h3>AI-Powered Business Assistant</h3>
+                        <p>
+                            A structured prompt-engineering workflow utilizing generative AI tools to automate market research summaries, draft executive reports, and assist non-technical managers in interpreting spreadsheet trends.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-pill">Applied AI</span>
+                            <span class="tech-pill">Prompt Engineering</span>
+                            <span class="tech-pill">Workflow Automation</span>
+                        </div>
+                        <div class="project-footer">
+                            <span class="project-status"><i class="fa-regular fa-clock"></i> Placeholder – Actual Work Coming Soon</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================================================================
+         CONTACT SECTION
+         ====================================================================== -->
+    <section class="section section-dark" id="contact">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">Get In Touch</span>
+                <h2 class="section-title">Contact Me</h2>
+                <p class="section-desc">Interested in discussing internships, data analysis projects, or collaboration opportunities? Feel free to reach out.</p>
+            </div>
+
+            <div class="contact-grid">
+                <!-- Contact Information -->
+                <div class="contact-info-box reveal">
+                    <h3>Let's Connect</h3>
+                    <p>I am actively looking for opportunities to apply my business and data analytics skills in real-world environments.</p>
+
+                    <div class="contact-items">
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+                            <div class="contact-details">
+                                <span>Email Address</span>
+                                <a href="mailto:youssef.nady@example.com">youssef.nady@example.com</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+                            <div class="contact-details">
+                                <span>Phone Number</span>
+                                <a href="tel:+201000000000">+20 100 000 0000 (Placeholder)</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fa-brands fa-linkedin-in"></i></div>
+                            <div class="contact-details">
+                                <span>LinkedIn Profile</span>
+                                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">linkedin.com/in/youssef-mohamed-nady</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fa-brands fa-github"></i></div>
+                            <div class="contact-details">
+                                <span>GitHub Profile</span>
+                                <a href="https://github.com" target="_blank" rel="noopener noreferrer">github.com/youssef-nady-data</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form-card reveal">
+                    <form id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Full Name</label>
+                                <input type="text" id="name" class="form-control" placeholder="e.g., Sarah Ahmed" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" class="form-control" placeholder="e.g., sarah@company.com" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" class="form-control" placeholder="Internship Opportunity / Project Inquiry" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" class="form-control" placeholder="Write your message here..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">
+                            <i class="fa-solid fa-paper-plane"></i>
+                            Send Message
+                        </button>
+
+                        <div class="form-feedback" id="formFeedback">
+                            <i class="fa-solid fa-circle-check"></i> Thank you! Your message has been prepared. Youssef will get back to you soon.
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================================================================
+         FOOTER
+         ====================================================================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="#home" class="logo">
+                        <i class="fa-solid fa-chart-line" style="color: var(--blue-bright);"></i>
+                        Youssef<span>.Nady</span>
+                    </a>
+                    <p>Third-Year Business Administration Student specializing in Applied Artificial Intelligence and Data Analysis.</p>
+                </div>
+
+                <ul class="footer-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#education">Education</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+
+                <div class="footer-socials">
+                    <a href="#contact" class="social-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#contact" class="social-icon" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="#contact" class="social-icon" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear"></span> Youssef Mohamed Nady. All Rights Reserved.</p>
+                <p>Designed for Business Intelligence & Data Analytics Opportunities</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- ======================================================================
+         VANILLA JAVASCRIPT
+         ====================================================================== -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // 1. Set Dynamic Copyright Year
+            document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+            // 2. Mobile Navigation Toggle
+            const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+            const navLinks = document.getElementById('navLinks');
+            const navItems = document.querySelectorAll('.nav-link');
+
+            mobileMenuBtn.addEventListener('click', () => {
+                navLinks.classList.toggle('open');
+                const icon = mobileMenuBtn.querySelector('i');
+                icon.classList.toggle('fa-bars');
+                icon.classList.toggle('fa-xmark');
+            });
+
+            navItems.forEach(item => {
+                item.addEventListener('click', () => {
+                    navLinks.classList.remove('open');
+                    const icon = mobileMenuBtn.querySelector('i');
+                    icon.classList.add('fa-bars');
+                    icon.classList.remove('fa-xmark');
+                });
+            });
+
+            // 3. Navbar Scroll Styling, Active Link Spy & Back-to-Top Visibility
+            const navbar = document.getElementById('navbar');
+            const backToTopBtn = document.getElementById('backToTop');
+            const sections = document.querySelectorAll('section[id]');
+
+            window.addEventListener('scroll', () => {
+                const scrollY = window.scrollY;
+
+                // Navbar shadow
+                if (scrollY > 50) {
+                    navbar.classList.add('scrolled');
+                } else {
+                    navbar.classList.remove('scrolled');
+                }
+
+                // Back-to-top button
+                if (scrollY > 450) {
+                    backToTopBtn.classList.add('visible');
+                } else {
+                    backToTopBtn.classList.remove('visible');
+                }
+
+                // Active Nav Link Highlighting
+                sections.forEach(section => {
+                    const sectionTop = section.offsetTop - 120;
+                    const sectionHeight = section.offsetHeight;
+                    const sectionId = section.getAttribute('id');
+
+                    if (scrollY >= sectionTop && scrollY < sectionTop + sectionHeight) {
+                        navItems.forEach(link => {
+                            link.classList.remove('active');
+                            if (link.getAttribute('href') === `#${sectionId}`) {
+                                link.classList.add('active');
+                            }
+                        });
+                    }
+                });
+            });
+
+            backToTopBtn.addEventListener('click', () => {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+
+            // 4. Scroll Reveal & Animated Skill Progress Bars
+            const revealElements = document.querySelectorAll('.reveal');
+            const progressBars = document.querySelectorAll('.progress-fill');
+
+            const observerOptions = {
+                threshold: 0.15,
+                rootMargin: '0px 0px -40px 0px'
+            };
+
+            const revealObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+
+                        // Animate any progress bars inside the revealed element
+                        const bars = entry.target.querySelectorAll('.progress-fill');
+                        bars.forEach(bar => {
+                            bar.style.width = bar.getAttribute('data-width');
+                        });
+
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, observerOptions);
+
+            revealElements.forEach(el => revealObserver.observe(el));
+
+            // 5. Contact Form Submission Handler
+            const contactForm = document.getElementById('contactForm');
+            const formFeedback = document.getElementById('formFeedback');
+
+            contactForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                formFeedback.style.display = 'block';
+                contactForm.reset();
+                setTimeout(() => {
+                    formFeedback.style.display = 'none';
+                }, 6000);
+            });
+
+            // 6. Client-Side Pure PDF CV Generator (Zero External Dependencies)
+            // Generates and downloads a clean, valid multi-section PDF resume on click
+            const downloadCvBtn = document.getElementById('downloadCvBtn');
+
+            downloadCvBtn.addEventListener('click', () => {
+                const pdfBlob = generateResumePDF();
+                const url = URL.createObjectURL(pdfBlob);
+                const a = document.createElement('a');
+                a.href = url;
+                a.download = 'Youssef_Mohamed_Nady_CV.pdf';
+                document.body.appendChild(a);
+                a.click();
+                document.body.removeChild(a);
+                URL.revokeObjectURL(url);
+            });
+
+            function generateResumePDF() {
+                const lines = [
+                    { text: 'YOUSSEF MOHAMED NADY', size: 20, bold: true, y: 780 },
+                    { text: 'Business Student | Aspiring Data Analyst | AI Enthusiast', size: 11, bold: false, y: 760 },
+                    { text: 'Email: youssef.nady@example.com  |  Phone: +20 100 000 0000', size: 10, bold: false, y: 742 },
+                    { text: 'LinkedIn: linkedin.com/in/youssef-mohamed-nady  |  GitHub: github.com/youssef-nady-data', size: 10, bold: false, y: 727 },
+
+                    { text: 'PROFESSIONAL SUMMARY', size: 13, bold: true, y: 695 },
+                    { text: 'Ambitious Third-Year Faculty of Commerce student with foundational expertise in Business', size: 10, bold: false, y: 677 },
+                    { text: 'Administration, Applied Artificial Intelligence, and Data Analysis. Passionate about turning', size: 10, bold: false, y: 663 },
+                    { text: 'raw data into actionable business intelligence and optimizing workflows with AI.', size: 10, bold: false, y: 649 },
+
+                    { text: 'EDUCATION & CERTIFICATIONS', size: 13, bold: true, y: 617 },
+                    { text: '- Bachelor of Commerce (Third-Year Student) - Faculty of Commerce', size: 10, bold: true, y: 599 },
+                    { text: '- Applied AI Diploma - Scientific Center', size: 10, bold: true, y: 583 },
+                    { text: '- Data Analysis Diploma - Scientific Center', size: 10, bold: true, y: 567 },
+
+                    { text: 'TECHNICAL SKILLS', size: 13, bold: true, y: 535 },
+                    { text: '- Core: Microsoft Excel, Data Cleaning, Data Visualization, HTML & CSS Basics', size: 10, bold: false, y: 517 },
+                    { text: '- AI & Automation: Artificial Intelligence Tools, Prompt Engineering', size: 10, bold: false, y: 502 },
+                    { text: '- Currently Learning: Power BI, SQL, Python for Data Analysis', size: 10, bold: false, y: 487 },
+
+                    { text: 'BUSINESS SKILLS', size: 13, bold: true, y: 455 },
+                    { text: '- Business Analysis, Financial Analysis Fundamentals, Problem Solving, Critical Thinking', size: 10, bold: false, y: 437 },
+                    { text: '- Communication Skills, Time Management, Teamwork & Collaboration', size: 10, bold: false, y: 422 },
+
+                    { text: 'PORTFOLIO PROJECTS (SAMPLE CONCEPTS)', size: 13, bold: true, y: 390 },
+                    { text: '1. Sales Data Analysis Dashboard (Excel, Power BI, KPI Design)', size: 10, bold: false, y: 372 },
+                    { text: '2. Business Performance Analysis (Business Analysis, Excel, SQL)', size: 10, bold: false, y: 357 },
+                    { text: '3. Excel Financial Dashboard (Advanced Excel, Pivot Tables, Variance Analysis)', size: 10, bold: false, y: 342 },
+                    { text: '4. AI-Powered Business Assistant (Applied AI, Prompt Engineering)', size: 10, bold: false, y: 327 },
+
+                    { text: 'RECOMMENDED LEARNING ROADMAP', size: 13, bold: true, y: 295 },
+                    { text: '- Advanced Excel | Power BI (PL-300) | SQL Fundamentals | Python for Data Analysis', size: 10, bold: false, y: 277 },
+                    { text: '- Statistics for Data Science | Machine Learning Fundamentals | Google Data Analytics', size: 10, bold: false, y: 262 }
+                ];
+
+                let contentStream = '';
+                lines.forEach(line => {
+                    const font = line.bold ? '/F2' : '/F1';
+                    const safeText = line.text.replace(/\\/g, '\\\\').replace(/\(/g, '\\(').replace(/\)/g, '\\)');
+                    contentStream += `BT ${font} ${line.size} Tf 50 ${line.y} Td (${safeText}) Tj ET\n`;
+                });
+
+                // Divider lines in PDF
+                contentStream += '0.15 0.39 0.92 RG 1 w 50 715 m 560 715 l S\n';
+
+                const objects = [
+                    '1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj\n',
+                    '2 0 obj << /Type /Pages /Kids [3 0 R] /Count 1 >> endobj\n',
+                    '3 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 842] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >> endobj\n',
+                    `4 0 obj << /Length ${contentStream.length} >> stream\n${contentStream}endstream\nendobj\n`,
+                    '5 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj\n',
+                    '6 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >> endobj\n'
+                ];
+
+                let pdf = '%PDF-1.4\n';
+                const offsets = [0];
+
+                objects.forEach(obj => {
+                    offsets.push(pdf.length);
+                    pdf += obj;
+                });
+
+                const xrefStart = pdf.length;
+                pdf += `xref\n0 ${objects.length + 1}\n`;
+                pdf += '0000000000 65535 f \n';
+                for (let i = 1; i < offsets.length; i++) {
+                    pdf += String(offsets[i]).padStart(10, '0') + ' 00000 n \n';
+                }
+
+                pdf += `trailer << /Size ${objects.length + 1} /Root 1 0 R >>\nstartxref\n${xrefStart}\n%%EOF`;
+
+                return new Blob([pdf], { type: 'application/pdf' });
+            }
+        });
+    </script>
+</body>
+</html>
